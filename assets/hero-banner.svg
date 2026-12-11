@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="100%" height="100%" role="img" aria-label="David Rip — Founder &amp; AI Systems Architect">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06080D" />
+      <stop offset="55%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#11131C" />
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C99A3C" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#FF6B1A" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#FF1F6E" stop-opacity="0.85" />
+    </linearGradient>
+
+    <linearGradient id="accentText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F3E8CF" />
+      <stop offset="45%" stop-color="#E3C274" />
+      <stop offset="100%" stop-color="#FF6B1A" />
+    </linearGradient>
+
+    <radialGradient id="glowAmber" cx="82%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#FF6B1A" stop-opacity="0.18" />
+      <stop offset="55%" stop-color="#C99A3C" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowGold" cx="14%" cy="85%" r="40%">
+      <stop offset="0%" stop-color="#C99A3C" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" />
+    </pattern>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; r: 4.5; }
+        50% { opacity: 0.35; r: 6.5; }
+      }
+      @keyframes scanBar {
+        0% { transform: translateX(-320px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateX(1220px); opacity: 0; }
+      }
+      .pulse { animation: pulseDot 2.4s ease-in-out infinite; }
+      .scan { animation: scanBar 5.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    </style>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="326" rx="18" />
+    </clipPath>
+  </defs>
+
+  <!-- Main Frame -->
+  <g clip-path="url(#cardClip)">
+    <rect x="2" y="2" width="1196" height="326" rx="18" fill="url(#bgGrad)" />
+    <rect x="2" y="2" width="1196" height="326" fill="url(#grid)" />
+    <rect x="2" y="2" width="1196" height="326" fill="url(#glowAmber)" />
+    <rect x="2" y="2" width="1196" height="326" fill="url(#glowGold)" />
+
+    <!-- Top Accent Bar + Animated Laser Scan -->
+    <rect x="2" y="2" width="1196" height="4" fill="url(#borderGrad)" />
+    <rect class="scan" x="0" y="2" width="260" height="4" fill="#FFFFFF" opacity="0.75" />
+
+    <!-- Decorative Right Architectural Rings -->
+    <circle cx="1065" cy="115" r="115" fill="none" stroke="#C99A3C" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="6 6" />
+    <circle cx="1065" cy="115" r="78" fill="none" stroke="#FF6B1A" stroke-opacity="0.16" stroke-width="1" />
+    <circle cx="1065" cy="115" r="42" fill="none" stroke="#E3C274" stroke-opacity="0.22" stroke-width="1.2" />
+    <polygon points="1065,86 1090,101 1090,129 1065,144 1040,129 1040,101" fill="#FF6B1A" fill-opacity="0.08" stroke="#E3C274" stroke-opacity="0.45" stroke-width="1.2" />
+    <circle cx="1065" cy="115" r="5" fill="#FF6B1A" />
+  </g>
+
+  <!-- Outer Border -->
+  <rect x="2" y="2" width="1196" height="326" rx="18" fill="none" stroke="url(#borderGrad)" stroke-opacity="0.5" stroke-width="1.5" />
+
+  <!-- Top Telemetry Header -->
+  <rect x="48" y="34" width="420" height="28" rx="14" fill="#131924" stroke="#263042" stroke-width="1" />
+  <circle class="pulse" cx="66" cy="48" r="4.5" fill="#10B981" />
+  <circle cx="66" cy="48" r="3.5" fill="#34D399" />
+  <text x="82" y="52" class="mono" font-size="11.5" font-weight="700" fill="#D1FAE5" letter-spacing="1.1">PRODUCTION SYSTEMS ONLINE · CALI, CO → GLOBAL</text>
+
+  <rect x="920" y="34" width="232" height="28" rx="14" fill="#1A1512" stroke="#C99A3C" stroke-opacity="0.45" stroke-width="1" />
+  <text x="1036" y="52" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#E3C274" letter-spacing="1.2">DUAL-CORE ARCHITECTURE</text>
+
+  <!-- Identity & Headline -->
+  <text x="48" y="128" class="sans" font-size="56" font-weight="900" fill="#FFFFFF" letter-spacing="-1.2">DAVID RIP</text>
+  <text x="362" y="124" class="mono" font-size="20" font-weight="700" fill="url(#accentText)" letter-spacing="0.5">@Davidriip23</text>
+
+  <text x="48" y="162" class="sans" font-size="19" font-weight="600" fill="#E2E8F0" letter-spacing="0.2">
+    Founder &amp; AI Systems Architect · Sovereign Enterprise Infrastructure, Clinical SaaS &amp; Voice AI
+  </text>
+  <text x="48" y="188" class="sans" font-size="14" font-weight="400" fill="#94A3B8">
+    Designing sub-500ms conversational engines, multi-tenant Postgres RLS platforms, and zero-commission 24/7 commerce systems.
+  </text>
+
+  <!-- Bottom 3 Telemetry Modules -->
+  <!-- Card 1 -->
+  <rect x="48" y="216" width="354" height="82" rx="12" fill="#0F141D" fill-opacity="0.92" stroke="#222C3C" stroke-width="1" />
+  <rect x="48" y="216" width="4" height="82" rx="2" fill="#10B981" />
+  <text x="66" y="239" class="mono" font-size="10.5" font-weight="700" fill="#10B981" letter-spacing="1.1">01 // HEALTHCARE OPERATING SYSTEM</text>
+  <text x="66" y="262" class="sans" font-size="16" font-weight="800" fill="#FFFFFF">CAV — Clínicas de Alto Valor</text>
+  <text x="66" y="282" class="mono" font-size="11" fill="#94A3B8">Voice SIP &lt;500ms · RIPS 2275 JSON · Postgres RLS</text>
+
+  <!-- Card 2 -->
+  <rect x="422" y="216" width="354" height="82" rx="12" fill="#0F141D" fill-opacity="0.92" stroke="#222C3C" stroke-width="1" />
+  <rect x="422" y="216" width="4" height="82" rx="2" fill="#FF6B1A" />
+  <text x="440" y="239" class="mono" font-size="10.5" font-weight="700" fill="#FF6B1A" letter-spacing="1.1">02 // ENTERPRISE AI &amp; 24/7 COMMERCE</text>
+  <text x="440" y="262" class="sans" font-size="16" font-weight="800" fill="#FFFFFF">BASTION AI &amp; AGENTE PILO</text>
+  <text x="440" y="282" class="mono" font-size="11" fill="#94A3B8">0% Fee Direct Stores · Custom B2B Systems · 1:1</text>
+
+  <!-- Card 3 -->
+  <rect x="796" y="216" width="356" height="82" rx="12" fill="#0F141D" fill-opacity="0.92" stroke="#222C3C" stroke-width="1" />
+  <rect x="796" y="216" width="4" height="82" rx="2" fill="#E3C274" />
+  <text x="814" y="239" class="mono" font-size="10.5" font-weight="700" fill="#E3C274" letter-spacing="1.1">03 // PRODUCTION STACK &amp; BILLING</text>
+  <text x="814" y="262" class="sans" font-size="16" font-weight="800" fill="#FFFFFF">Strict TypeScript &amp; Dual Billing</text>
+  <text x="814" y="282" class="mono" font-size="11" fill="#94A3B8">Next.js 15 · Node 22 · Stripe USD + Wompi COP</text>
+</svg>
