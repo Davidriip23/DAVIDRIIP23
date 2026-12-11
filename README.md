@@ -8,7 +8,7 @@
 [![Agente Pilo](https://img.shields.io/badge/AGENTE_PILO-24%2F7_Direct_Stores-FF6B1A?style=for-the-badge&logo=lightning&logoColor=white&labelColor=0D1117)](https://bastionai.space/agentepilo)
 [![CAV SaaS](https://img.shields.io/badge/CAV_SaaS-Healthcare_OS-10B981?style=for-the-badge&logo=google-cloud&logoColor=white&labelColor=0D1117)](https://cav-clinicas.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-David_Rip-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117)](https://www.linkedin.com/in/david-garcia-cav/)
-[![Personal Hub](https://img.shields.io/badge/Hub-333.EXP-C99A3C?style=for-the-badge&logo=safari&logoColor=white&labelColor=0D1117)](https://davidrip23-port.vercel.app)
+[![Personal Hub](https://img.shields.io/badge/Hub-333.EXP-C99A3C?style=for-the-badge&logo=safari&logoColor=white&labelColor=0D1117)](https://www.davidirip23.space/portfolio)
 
 </div>
 
